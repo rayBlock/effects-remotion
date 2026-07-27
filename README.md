@@ -1,54 +1,43 @@
-# Remotion video
+# Remotion effects showcase
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
-
-Welcome to your Remotion project!
+Standalone Remotion sandbox for evaluating `@remotion/effects`, `@remotion/transitions`, HTML-in-canvas capture, and custom WebGPU effects for the driffs effect-registry work.
 
 ## Commands
 
-**Install Dependencies**
+Install dependencies:
 
 ```console
-npm i
+bun install
 ```
 
-**Start Preview**
+Start Studio:
 
 ```console
-npm run dev
+bun run dev
 ```
 
-**Render video**
+List compositions:
 
 ```console
-npx remotion render
+npx remotion compositions src/index.ts --gl=angle --chrome-mode=chrome-for-testing
 ```
 
-**Upgrade Remotion**
+Smoke-render the WebGPU transition lab:
 
 ```console
-npx remotion upgrade
+npx remotion render src/index.ts WebGPUPlayground out/webgpu-transition-lab-smoke.mp4 --frames=740-799 --gl=angle --chrome-mode=chrome-for-testing
 ```
 
 ## Docs
 
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
+- `EFFECTS_DISSECTION.md`: source-level catalog of official effects, backends, costs, transition mechanisms, and driffs fit.
+- `WEBGPU_CAPABILITIES.md`: compact WebGPU capability map and current sandbox coverage.
+- `REMOTION_EFFECTS_WEBGPU_HTML_CANVAS_GUIDE.md`: full working guide for Remotion canvas effects, HTML-in-canvas, transitions, custom WebGPU effects, render settings, and driffs integration.
 
-## Help
+## Runtime
 
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
-
-## Issues
-
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
+The sandbox is configured with `--gl=angle`, `allowHtmlInCanvas`, and `concurrency=1`. Keep those defaults for local verification; WebGL/WebGPU context loss is much more likely when rendering concurrent canvas-heavy frames.
 
 ## License
 
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+Remotion's license may require a company license for some entities. See the Remotion license terms.
