@@ -29,12 +29,12 @@ const sliceBloomShader: HtmlInCanvasShader<SliceBloomTransitionProps> = (canvas)
     throw new Error("Could not acquire 2D context for sliceBloomTransition.");
   }
 
-  const drawScene = (image: ElementImage | null, width: number, height: number) => {
+  const drawScene = (image: OffscreenCanvas | null, width: number, height: number) => {
     if (!image) {
       return;
     }
 
-    ctx.drawElementImage(image, 0, 0, width, height);
+    ctx.drawImage(image, 0, 0, width, height);
   };
 
   return {

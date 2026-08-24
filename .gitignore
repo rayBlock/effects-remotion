@@ -5,3 +5,13 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Local render bundles and agent scratch
+build/
+.hermes/
+
+# Local footage used by local-only compositions (not part of the public repo)
+public/
+src/Root.local.tsx
+src/Root.public.tsx
+PROGRESS.md

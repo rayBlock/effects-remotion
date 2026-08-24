@@ -546,7 +546,7 @@ const TransitionLabScene: React.FC = () => (
       <TransitionSeries.Sequence durationInFrames={64} name="Custom Transition Source">
         <LabPanel
           title="TransitionSeries captures DOM"
-          body="Outgoing and incoming React layouts are captured as ElementImages at the cut point."
+          body="Outgoing and incoming React layouts are captured into offscreen canvases at the cut point."
           accent="#17b890"
           layout="bands"
         />

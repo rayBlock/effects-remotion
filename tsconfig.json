@@ -7,6 +7,11 @@
     "noEmit": true,
     "lib": ["es2017"],
     "types": ["web", "@webgpu/types"],
+    "baseUrl": ".",
+    "paths": {
+      "three/webgpu": ["./node_modules/@types/three/build/three.webgpu.d.ts"],
+      "three/tsl": ["./node_modules/@types/three/build/three.tsl.d.ts"]
+    },
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,

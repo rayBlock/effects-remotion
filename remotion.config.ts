@@ -9,7 +9,6 @@ import { Config } from "@remotion/cli/config";
 import { enableTailwind } from "@remotion/tailwind-v4";
 
 Config.setChromiumOpenGlRenderer("angle");
-Config.setAllowHtmlInCanvasEnabled(true);
 Config.setConcurrency(1);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
